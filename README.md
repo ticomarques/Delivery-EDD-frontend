@@ -17,6 +17,10 @@
 Este projeto foi construido usando a arquitetura de event drive design, usando Redis como banco de dados
 
 <h1 align="center">
+    <img alt="project" title="#About" src="https://github.com/ticomarques/Delivery-EDD-frontend/blob/main/public/screen2.png?raw=true" />
+</h1>
+
+<h1 align="center">
     <img alt="project" title="#About" src="https://github.com/ticomarques/Delivery-EDD-frontend/blob/main/public/screen.png?raw=true" />
 </h1>
 
